@@ -124,6 +124,6 @@ status:
 
 <p align="center">
 <!-- pulse:footer -->
-<sub>last scrape <code>2026-12-02 UTC</code> · refreshed every 6h by a GitHub Action · rendered by <a href="pulse"><code>pulse</code></a> — no third-party widgets</sub>
+<sub>last scrape <code>2026-12-03 UTC</code> · refreshed every 6h by a GitHub Action · rendered by <a href="pulse"><code>pulse</code></a> — no third-party widgets</sub>
 <!-- /pulse:footer -->
 </p>
